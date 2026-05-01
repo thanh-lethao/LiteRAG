@@ -1,5 +1,5 @@
 [build-system]  # https://docs.astral.sh/uv/concepts/projects/config/#build-systems
-requires = ["hatchling>=1.27.0"]
+requires = ["hatchling>=1.29.0"]
 build-backend = "hatchling.build"
 
 [project]  # https://packaging.python.org/en/latest/specifications/pyproject-toml/
@@ -58,42 +58,42 @@ issues = "https://github.com/superlinear-ai/raglite/issues"
 
 [dependency-groups]  # https://docs.astral.sh/uv/concepts/projects/dependencies/#development-dependencies
 dev = [
-  "commitizen (>=4.3.0)",
-  "coverage[toml] (>=7.6.10)",
-  "ipykernel (>=6.29.4)",
-  "ipython (>=8.18.0)",
-  "ipywidgets (>=8.1.2)",
-  "mypy (>=1.18.2)",
-  "pdoc (>=15.0.1)",
-  "poethepoet (>=0.32.1)",
-  "pre-commit (>=4.0.1)",
-  "pytest (>=8.3.4)",
-  "pytest-mock (>=3.14.0)",
-  "pytest-xdist (>=3.6.1)",
-  "python-dotenv (>=1.0.0)",
-  "ruff (>=0.10.0)",
-  "typeguard (>=4.4.1)",
+  "commitizen (>=4.13.10)",
+  "coverage[toml] (>=7.13.5)",
+  "ipykernel (>=7.2.0)",
+  "ipython (>=8.39.0)",
+  "ipywidgets (>=8.1.8)",
+  "mypy (>=1.20.2)",
+  "pdoc (>=16.0.0)",
+  "poethepoet (>=0.45.0)",
+  "pre-commit (>=4.6.0)",
+  "pytest (>=9.0.3)",
+  "pytest-mock (>=3.15.1)",
+  "pytest-xdist (>=3.8.0)",
+  "python-dotenv (>=1.2.2)",
+  "ruff (>=0.15.12)",
+  "typeguard (>=4.5.1)",
 ]
 
 [project.optional-dependencies]  # https://packaging.python.org/en/latest/guides/writing-pyproject-toml/#dependencies-optional-dependencies
 # Frontend:
-chainlit = ["chainlit (>=2.0.0)"]
+chainlit = ["chainlit (>=2.11.1)"]
 # Large Language Models:
-llama-cpp-python = ["llama-cpp-python (>=0.3.9)"]
+llama-cpp-python = ["llama-cpp-python (>=0.3.21)"]
 # Markdown conversion:
-mistral-ocr = ["mistralai (>=1.10.1)"]
-pandoc = ["pypandoc-binary (>=1.13)"]
+mistral-ocr = ["mistralai (>=2.4.4)"]
+pandoc = ["pypandoc-binary (>=1.17)"]
 # Evaluation:
-ragas = ["pandas (>=2.1.1)", "ragas (>=0.3.3)"]
+ragas = ["pandas (>=2.3.3)", "ragas (>=0.4.3)"]
 # Benchmarking:
 bench = [
-  "faiss-cpu (>=1.11.0)",
-  "ir_datasets (>=0.5.10)",
-  "ir_measures (>=0.3.7)",
-  "llama-index (>=0.12.39)",
-  "llama-index-vector-stores-faiss (>=0.4.0)",
-  "openai (>=1.75.0)",
-  "pandas (>=2.1.1)",
+  "faiss-cpu (>=1.13.2)",
+  "ir_datasets (>=0.5.11)",
+  "ir_measures (>=0.4.3)",
+  "llama-index (>=0.14.21)",
+  "llama-index-vector-stores-faiss (>=0.6.0)",
+  "openai (>=2.33.0)",
+  "pandas (>=2.3.3)",
   "python-slugify (>=8.0.4)",
 ]
 
